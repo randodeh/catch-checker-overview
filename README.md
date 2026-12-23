@@ -1,14 +1,14 @@
 # Catch checker: did the ball bounce before the catch?
 
-A two-day team hackathon project, UAL Creative Computing Institute, December 2026. The code and data are not public.
+A two-day team project from Human in the Loop, the Creative Computing Institute (CCI) hackathon at University of the Arts London, December 2026. The code and data are not public.
 
 ## The problem
 
-In cricket, a catch only counts if the ball has not touched the ground first. Low catches are hard to call, because the ball is close to the turf and replays from different angles can disagree.
+In cricket, a catch only counts if the ball has not touched the ground first. Low catches are hard to call, and replays from different angles can disagree.
 
 ## What we built
 
-A checker that uses data from a smart cricket ball, which records where it is and how it moves. It checks two things: how high the ball was when it was first touched, and how hard that contact was. It gives a verdict only when both agree. Otherwise, or when the data is poor, it passes the catch to the umpire with its reasons and an evidence plot.
+A checker that uses data from a smart cricket ball, which records where it is and how it moves. It checks how high the ball was at first contact, and how hard that contact was. It gives a verdict only when both agree. Otherwise, or when the data is poor, it passes the catch to the umpire with its reasons and an evidence plot.
 
 ## My role
 
@@ -20,7 +20,7 @@ On my 53 labelled throws, the checker called 30 correctly, got 1 wrong and passe
 
 ## Limits
 
-All the data came from one practice session with one catcher, and there were few throws. These results may not hold for other players, pitches or match conditions.
+The data came from one practice session with one catcher, and there were few throws. These results may not hold for other players, pitches or match conditions.
 
 ## Team
 
