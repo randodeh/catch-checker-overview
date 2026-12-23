@@ -1,6 +1,6 @@
 # Catch checker: did the ball bounce before the catch?
 
-A two-day team project from Human in the Loop, the Creative Computing Institute (CCI) hackathon at University of the Arts London, December 2026. The code and data stay private because they include material shared with us in confidence.
+A two-day team project from Human in the Loop, the Creative Computing Institute (CCI) hackathon at University of the Arts London, December 2026. The code and data stay private because they include material shared with us in confidence. Our team won.
 
 ## The problem
 
@@ -17,6 +17,10 @@ In a team of four, I labelled the throws by hand from video, without seeing the 
 ## Results
 
 On my 53 labelled throws, the checker called 30 correctly, got 1 wrong and passed 22 to the umpire.
+
+## What we learned
+
+Throws that bounced had mostly been thrown from lower down, so height gave away much of the answer. Our models scored only a little better than release height alone, so they had partly learned how each throw was made rather than whether the ball bounced. The score above probably looks better than it would in a real match. A fairer test needs throws that all start the same way, and a sensor that captures the impact in more detail.
 
 ## Limits
 
