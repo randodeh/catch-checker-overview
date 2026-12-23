@@ -1,6 +1,6 @@
 # Catch checker: did the ball bounce before the catch?
 
-A two-day team project from Human in the Loop, the Creative Computing Institute (CCI) hackathon at University of the Arts London, December 2026. The code and data are not public.
+A two-day team project from Human in the Loop, the Creative Computing Institute (CCI) hackathon at University of the Arts London, December 2026. The code and data stay private because they include material shared with us in confidence.
 
 ## The problem
 
@@ -12,7 +12,7 @@ A checker that uses data from a smart cricket ball, which records where it is an
 
 ## My role
 
-In a team of four, I labelled the throws by hand from video, without seeing the sensor data, so they could serve as an independent test. I then analysed how the checker performed against my labels, and whether the results still held when the less certain labels were left out.
+In a team of four, I labelled the throws by hand from video, without seeing the sensor data, as an independent test. I then analysed how the checker performed against my labels, and whether the results still held when the less certain labels were left out.
 
 ## Results
 
@@ -20,7 +20,7 @@ On my 53 labelled throws, the checker called 30 correctly, got 1 wrong and passe
 
 ## Limits
 
-The data came from one practice session with one catcher, and there were few throws. These results may not hold for other players, pitches or match conditions.
+The data came from one practice session with one catcher, and there were few throws. Results may not hold for other players or pitches.
 
 ## Team
 
